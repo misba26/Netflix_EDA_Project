@@ -1,0 +1,1 @@
+Netflix EDA ProjectThis project analyzes the Netflix Movies and TV Shows dataset using Python, Pandas, Matplotlib, and Seaborn.Tools Used:PythonPandasNumPyMatplotlibSeabornGoogle ColabDataset:Netflix Movies and TV Shows Dataset from Kaggle
